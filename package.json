@@ -6,13 +6,16 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "metronome:setup": "node scripts/setup-metronome.mjs",
+    "metronome:cleanup": "node scripts/cleanup-metronome.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.4.0",
     "@metronome/sdk": "^3.4.1",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
+    "dotenv": "^17.4.2",
     "iron-session": "^8.0.4",
     "lucide-react": "^1.8.0",
     "next": "16.2.3",
@@ -34,6 +37,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.2.3",
     "tailwindcss": "^4",
+    "ts-node": "^10.9.2",
     "typescript": "^5"
   }
 }
